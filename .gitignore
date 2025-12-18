@@ -1,0 +1,16 @@
+# Binaries
+game
+*.o
+*.exe
+*.out
+
+# System
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Build
+build/
